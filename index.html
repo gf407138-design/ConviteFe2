@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aniversário do Fernando! 🍖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-in">
+      <div class="apron-icon" aria-label="Avental de Churrasqueiro">
+        <svg viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Neck strap -->
+          <path d="M40 10 Q60 0 80 10 L78 30 Q60 20 42 30 Z" fill="#c0392b"/>
+          <!-- Apron body -->
+          <path d="M20 40 Q18 35 22 32 L42 30 Q60 20 78 30 L98 32 Q102 35 100 40 L95 130 Q93 145 60 148 Q27 145 25 130 Z" fill="#8b1a1a"/>
+          <!-- Apron pocket -->
+          <rect x="38" y="90" width="44" height="32" rx="4" fill="#6d1414"/>
+          <!-- Pocket stitching -->
+          <rect x="40" y="92" width="40" height="28" rx="3" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4,3"/>
+          <!-- Belt / tie -->
+          <rect x="18" y="68" width="84" height="12" rx="4" fill="#a01a1a"/>
+          <!-- Belt buckle -->
+          <rect x="52" y="70" width="16" height="8" rx="2" fill="#d4a017"/>
+          <rect x="56" y="73" width="8" height="2" rx="1" fill="#8b1a1a"/>
+          <!-- Fork icon on pocket -->
+          <g transform="translate(56, 96)" fill="#e8c46a">
+            <rect x="-2" y="0" width="4" height="18" rx="2"/>
+            <rect x="-6" y="0" width="2" height="8" rx="1"/>
+            <rect x="4" y="0" width="2" height="8" rx="1"/>
+            <path d="M-6 0 Q-6 -3 -2 -3 Q2 -3 6 -3 Q6 0 4 0 L-6 0 Z" />
+          </g>
+        </svg>
+      </div>
+      <p class="hero-label">Você está convidado!</p>
+      <h1 class="hero-title">Aniversário<br/>do Fernando!</h1>
+      <p class="hero-subtitle">Venha comemorar!</p>
+      <a href="#detalhes" class="btn-primary">Ver Detalhes</a>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </header>
+
+  <!-- DETALHES -->
+  <section class="details-section reveal" id="detalhes">
+    <div class="container">
+      <h2 class="section-title">Detalhes do Evento</h2>
+      <div class="details-grid">
+        <div class="detail-card">
+          <div class="detail-icon">📅</div>
+          <div class="detail-label">Data</div>
+          <div class="detail-value">4 de Julho</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">🕐</div>
+          <div class="detail-label">Horário</div>
+          <div class="detail-value">13:00h</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">📍</div>
+          <div class="detail-label">Local</div>
+          <div class="detail-value">Rua Campos Sales, 31</div>
+          <div class="detail-sub">Churrasqueira Monte Beluna</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="countdown-section reveal">
+    <div class="container">
+      <h2 class="section-title light">Faltam apenas...</h2>
+      <div class="countdown" id="countdown">
+        <div class="countdown-unit">
+          <span class="countdown-num" id="days">00</span>
+          <span class="countdown-label">Dias</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="hours">00</span>
+          <span class="countdown-label">Horas</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="minutes">00</span>
+          <span class="countdown-label">Minutos</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="seconds">00</span>
+          <span class="countdown-label">Segundos</span>
+        </div>
+      </div>
+      <p class="countdown-sub" id="countdown-msg">para a festa começar! 🔥</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>🔴⚪⚫ E VAI SÃO PAULO 🔴⚪⚫</p>
+    <a href="#top" class="back-to-top">↑ Voltar ao topo</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
